@@ -1,0 +1,19 @@
+body{
+    background-image: url(back.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.ok-ic{
+    position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background-color: #07212e;
+  z-index: -1;
+  opacity: 0.6;
+}
+th{
+    color:white;
+}

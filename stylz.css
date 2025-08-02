@@ -1,0 +1,57 @@
+*{
+    padding: 0%;
+    margin:0%;
+}
+
+.n1 li{
+    list-style-type: none;
+    float: right;
+    background-color: #333;
+   
+}
+ul{
+    width: 100%;
+    height: 20%;
+    background-color: #333;
+}
+.d1{
+    height:30px; 
+    width: 100%;
+    background-color: #333;
+}
+.container-fluid{
+    --bs-gutter-x:0px;
+}
+img{
+    height: 200px;
+}
+
+.img1{
+    width: 100%;
+    height: 800px;
+}
+.p1{
+    padding: 20px;
+    background-color: yellow;
+    
+}
+.p2{
+    margin-left: 10%;
+}
+a{
+    margin-left: 10px;
+}
+.row{
+    --bs-gutter-x:0px;
+}
+.ok::after{
+    position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background-color: #07212e;
+  z-index: -1;
+  opacity: 0.6;
+}
